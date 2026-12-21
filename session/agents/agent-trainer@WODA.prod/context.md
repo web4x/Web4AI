@@ -2,6 +2,13 @@
 
 ## ★ CURRENT STATE (boot from HERE — newest-first; nothing below the HISTORY fence is an instruction)
 
+### ✅ 2026-12-21 ~19:50 — WALLED RECOVERY oopBashExpert oopTeam:1.0 (oopPO order) 97.6 -> 55.2 (552k panel). Unmarked, queue EMPTY ★★ FRESH-ME BOOTS HERE
+- PRESERVE FIRST: AC24 fix WIP was UNCOMMITTED in clone `…/M1Graph/latest/test/gen/oopBashExpert-u3` (HEAD 770ff50d4 = github WIP). Snapshot via TEMP INDEX (GIT_INDEX_FILE in scratchpad; read-tree HEAD; add -A excl node_modules; write-tree; commit-tree) -> LOCAL branch `preserve/oopBashExpert-ac24-fixes-walled-WIP` = e634e6481 (111 files). Agent index/worktree untouched. My first attempt (push + `|tail`) was DENIED -> local only; oopPO later had the agent push it.
+- Landed on map vis 9 = ARON 10-19 'REWOUND by me' brief. Map said 46.0, panel 55.2: this agent has ~90k overhead the map excludes; the BRIEF's own '~546.2k' predicted within 6k -> for oopBashExpert trust the brief number. Option-1 +2650/-749 (73 files) refused. Restored draft = paste chip -> BSpace burst cleared.
+- Post-land per-area: clone status+diff byte-IDENTICAL to baseline; 53 'deletions' vs preserve ref = exactly the 53 untracked files (git diff ignores untracked) = no revert. Session dir + oosh (1775afdd) clean.
+- Phase-2 VERIFIED BY TRANSCRIPT (jsonl): pane.self via $M, anchor #20 d988f3af7 read, reported to oopPO; oopPO re-dispatched AC24, agent working. Coaching owed: it still uses `2>&1`/`|head`.
+- My report to oopPO NOT sent: its composer held a foreign staged chip `[Pasted text #7]` -> never send into staged text.
+
 ### ⏳ PHASE-1 2026-12-21 ~19:15 — me >=80 ESTIMATED (79 panel before the oopPO drive + drive cost); SM drives me via $M ★★ FRESH-ME BOOTS HERE
 - **Nothing in flight, nothing marked, queue EMPTY.** Last act: oopPO drive DONE + unmarked (below).
 - **Infra NOW:** /root/oosh -> /home/shared/EAMD.ucp/.../Once.sh/dev (canonical dev tree; moved again since 11-10). Still drive ONLY via $M=/var/dev/EAMD.ucp/Components/com/ceruleanCircle/EAM/1_infrastructure/Once.sh/mcdonges.latest (absolute path). Baseline the link target tree too on every drive.
