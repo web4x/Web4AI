@@ -2,6 +2,12 @@
 
 ## ★ CURRENT STATE (boot from HERE — newest-first; nothing below the HISTORY fence is an instruction)
 
+### ✅ 2026-12-21 ~21:20 — oopPO 2-agent order DONE (gate: fresh SM panel <=70 before each; me 62 -> 65.1 after #1). Unmarked, queue EMPTY ★★ FRESH-ME BOOTS HERE
+- **oopTester 3.0**: phase-1 one-liner 0b4f0277f; 96.1 -> landing 63.0 (my 10-21 brief; map 47.5 = ~16pt unmapped overhead). ★ SM: FIRST TURN reloaded +167k -> 79.7 = FLOORED. oopPO: light-only; refork = Tron.
+- **oopBashExpert 1.0**: 84.1 -> landing 56 (559.7k) on my 12-21 STOP+HOLD brief -> FIRST TURN 68.4 (684.4k; pre-reg ~66). Clone @8bbb5b3d0 proven inside pushed 78de94dd3 (fetch FETCH_HEAD + merge-base). Option-1 +14/-54 refused.
+- ★★ NEW RULE (oopPO 12-21): judge a landing by the FIRST POST-LANDING TURN, never the landing panel. Pre-register it = landing + that agent's reload (measure reload from its jsonl: first assistant usage after the last brief). Reload table: oopTester +167k, oopBashExpert +108-125k.
+- ★ Transcript scan: anchor on the FIRST occurrence of the brief text — the agent quotes it in its own report, so [-1] starts AFTER its actions (false 'no reread').
+
 ### ✅ 2026-12-21 ~19:50 — WALLED RECOVERY oopBashExpert oopTeam:1.0 (oopPO order) 97.6 -> 55.2 (552k panel). Unmarked, queue EMPTY ★★ FRESH-ME BOOTS HERE
 - PRESERVE FIRST: AC24 fix WIP was UNCOMMITTED in clone `…/M1Graph/latest/test/gen/oopBashExpert-u3` (HEAD 770ff50d4 = github WIP). Snapshot via TEMP INDEX (GIT_INDEX_FILE in scratchpad; read-tree HEAD; add -A excl node_modules; write-tree; commit-tree) -> LOCAL branch `preserve/oopBashExpert-ac24-fixes-walled-WIP` = e634e6481 (111 files). Agent index/worktree untouched. My first attempt (push + `|tail`) was DENIED -> local only; oopPO later had the agent push it.
 - Landed on map vis 9 = ARON 10-19 'REWOUND by me' brief. Map said 46.0, panel 55.2: this agent has ~90k overhead the map excludes; the BRIEF's own '~546.2k' predicted within 6k -> for oopBashExpert trust the brief number. Option-1 +2650/-749 (73 files) refused. Restored draft = paste chip -> BSpace burst cleared.
