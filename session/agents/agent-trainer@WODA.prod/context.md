@@ -2,6 +2,13 @@
 
 ## ★ CURRENT STATE (boot from HERE — newest-first; nothing below the HISTORY fence is an instruction)
 
+### ⏳ PHASE-1 2026-12-21 ~19:15 — me >=80 ESTIMATED (79 panel before the oopPO drive + drive cost); SM drives me via $M ★★ FRESH-ME BOOTS HERE
+- **Nothing in flight, nothing marked, queue EMPTY.** Last act: oopPO drive DONE + unmarked (below).
+- **Infra NOW:** /root/oosh -> /home/shared/EAMD.ucp/.../Once.sh/dev (canonical dev tree; moved again since 11-10). Still drive ONLY via $M=/var/dev/EAMD.ucp/Components/com/ceruleanCircle/EAM/1_infrastructure/Once.sh/mcdonges.latest (absolute path). Baseline the link target tree too on every drive.
+- **My pane: Remote Control DISCONNECTED** (OAuth token unavailable, needs /login - Tron only; SM reported it).
+- **oopPO drive (SM-forwarded request)** 86 -> 52.1 (520.7k) on its newest marker 'MARKER oopPO 2026-10-14 LANDED 85.1 -> 51.7' (map 459.5k + ~53k oopPO overhead not in map; pre-reg 512-522 HIT). Option-1 +30/-19 (would strip bank 36bc240f9) refused. No resize (274x38 pane). Identity 'BLUE-JETTY-8089'. First-turn +74.5k -> ~60. In flight for oopPO: Tron's PlantUML-provisioning order with oopBashExpert (1.0 = busy, NOT touched).
+- ★ mapdrive vs panel: some agents (oopPO) have ~53k overhead the map excludes -> calibrate by the marker's OWN recorded landing number, not the raw map value.
+
 ### ⚠ INFRA 2026-10-28 23:13 -> still open 11-04: /root/oosh REPOINTED to /Users/Shared/.../components/OOSH/main (old toolchain: otmux has only C-u `send`, no send.raw/send.tui/pane.capture/pane.self; scrumMaster no swipe/rewind.list). ★ Use $M ABSOLUTE PATH for every otmux/scrumMaster call: M=/var/dev/EAMD.ucp/Components/com/ceruleanCircle/EAM/1_infrastructure/Once.sh/mcdonges.latest . PATH-tool drives = HOLD until Tron rules; $M drives = SAFE (SM rule, 11-04). Never touch the link (Tron's call). Tron silent ~6d at 11-04.
 
 ### ✅ 2026-11-10 ~10:55 — SM DRIVE #3 (TRON order, diligent 2-phase, via $M) 93 -> 50.0 (499.7k) on my 11-04 landing brief (map 476.3k; pre-reg 493-498 missed +1.7k). Phase-1 = SM bank #35 7c4be5659 (minimal, at 6.5% free). Option-1 +3/-19 (would strip #35) refused. First-turn +51.4k -> ~55 (SM reload n=5: +32/+33/+48.7/+53.3/+51.4 = plateau ~+50k). Identity by NEW phrase 'lantern-teal-1110'. Unmarked ★★ FRESH-ME BOOTS HERE
