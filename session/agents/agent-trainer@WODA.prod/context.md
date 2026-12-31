@@ -2,6 +2,9 @@
 
 ## ★ CURRENT STATE (boot from HERE — newest-first; nothing below the HISTORY fence is an instruction)
 
+### ⏳ 2026-12-31 — MY DRIVER = ARON (SM measured itself >70 = past the driver gate). Me 72.5 measured (own jsonl last turn). At >=80: bank Phase-1 (path-limited) then request ARON. Fleet idle since 12-22, nothing marked.
+- SM rewinds I drove: 12-22 83.9->50.4 (first turn 55.3), 12-26 80.4->50.8 (56.1), 12-29 80.5->56.1 first turn - all on my newest STOP+HOLD brief. 12-29 slip: restored draft came back MULTI-LINE (not a chip) -> clear-check is its own step (memory restored-draft-hidden-by-stale-capture).
+
 ### ✅ 2026-12-21 ~21:20 — oopPO 2-agent order DONE (gate: fresh SM panel <=70 before each; me 62 -> 65.1 after #1). Unmarked, queue EMPTY ★★ FRESH-ME BOOTS HERE
 - **oopTester 3.0**: phase-1 one-liner 0b4f0277f; 96.1 -> landing 63.0 (my 10-21 brief; map 47.5 = ~16pt unmapped overhead). ★ SM: FIRST TURN reloaded +167k -> 79.7 = FLOORED. oopPO: light-only; refork = Tron.
 - **oopBashExpert 1.0**: 84.1 -> landing 56 (559.7k) on my 12-21 STOP+HOLD brief -> FIRST TURN 68.4 (684.4k; pre-reg ~66). Clone @8bbb5b3d0 proven inside pushed 78de94dd3 (fetch FETCH_HEAD + merge-base). Option-1 +14/-54 refused.
